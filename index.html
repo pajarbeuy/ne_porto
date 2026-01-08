@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pajar | Data Science & AI Enthusiast</title>
+    <meta name="description"
+        content="Portfolio of Pajar, a Data Science and AI enthusiast showcasing Image Classification, Sentiment Analysis, and Machine Learning projects.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': 'hsl(222, 47%, 11%)',
+                        'secondary': 'hsl(223, 47%, 15%)',
+                        'accent': 'hsl(199, 89%, 48%)',
+                        'accent-glow': 'hsla(199, 89%, 48%, 0.3)',
+                    },
+                    fontFamily: {
+                        'outfit': ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Animations CSS -->
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        [data-reveal] {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        [data-reveal].active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .modal.active {
+            display: flex !important;
+        }
+
+        .modal-content {
+            animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+
+<body class="bg-primary text-gray-100 font-outfit overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-[1000] bg-primary/80 backdrop-blur-md border-b border-white/10 transition-all duration-300"
+        id="navbar">
+        <div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-accent tracking-tight">PAJAR</div>
+            <ul class="hidden md:flex gap-8 list-none">
+                <li><a href="#home"
+                        class="text-gray-100 font-medium text-sm opacity-70 hover:opacity-100 hover:text-accent transition-all">Home</a>
+                </li>
+                <li><a href="#about"
+                        class="text-gray-100 font-medium text-sm opacity-70 hover:opacity-100 hover:text-accent transition-all">About</a>
+                </li>
+                <li><a href="#projects"
+                        class="text-gray-100 font-medium text-sm opacity-70 hover:opacity-100 hover:text-accent transition-all">Projects</a>
+                </li>
+                <li><a href="#skills"
+                        class="text-gray-100 font-medium text-sm opacity-70 hover:opacity-100 hover:text-accent transition-all">Skills</a>
+                </li>
+                <li><a href="#contact"
+                        class="text-gray-100 font-medium text-sm opacity-70 hover:opacity-100 hover:text-accent transition-all">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="h-screen flex items-center justify-center"
+        style="background: radial-gradient(circle at 50% 50%, hsl(223, 47%, 15%) 0%, hsl(222, 47%, 11%) 70%);">
+        <div class="text-center max-w-4xl px-5">
+            <span class="text-accent font-semibold tracking-widest uppercase text-xs mb-5 block" data-reveal>Data
+                Science & AI Enthusiast</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-8" data-reveal>
+                Building Intelligence <br><span class="text-accent">Through Data.</span>
+            </h1>
+            <p class="text-gray-400 text-xl mb-10" data-reveal>
+                I transform complex information into actionable insights and intelligent systems using Machine Learning
+                and Deep Learning.
+            </p>
+            <div class="flex gap-5 justify-center flex-col md:flex-row" data-reveal>
+                <a href="#projects"
+                    class="px-8 py-4 bg-accent text-white rounded-full font-semibold text-sm shadow-lg shadow-accent-glow hover:-translate-y-1 hover:shadow-xl hover:shadow-accent-glow transition-all">View
+                    My Work</a>
+                <a href="#contact"
+                    class="px-8 py-4 border border-white/10 text-gray-100 bg-white/5 rounded-full font-semibold text-sm hover:bg-white/10 transition-all">Get
+                    In Touch</a>
+            </div>
+        </div>
+    </section>
+    <br>
+
+    <!-- ABout -->
+    <section id="about" class="py-20">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="mb-16 text-center" data-reveal>
+                <h2 class="text-4xl font-extrabold mb-3">About Me</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded"></div>
+            </div>
+            <div class="flex flex-col md:flex-row gap-10 items-center">
+                <div class="w-full" data-reveal>
+                    <h3 class="text-3xl font-extrabold mb-4">Hello, I'm Pajar</h3>
+                    <p class="text-gray-400 mb-6">I'm a Data Science & AI Enthusiast with a passion for using data to
+                        solve real-world problems. I'm always learning and exploring new technologies to stay up-to-date
+                        with the latest trends in the field.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="mb-16 text-center" data-reveal>
+                <h2 class="text-4xl font-extrabold mb-3">Featured Projects</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Image Classification -->
+                <div class="project-card bg-secondary border border-white/10 rounded-3xl overflow-hidden transition-all duration-300 hover:border-accent hover:-translate-y-3 cursor-pointer group"
+                    data-reveal data-project="1">
+                    <div
+                        class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center relative overflow-hidden">
+                        <img src="image/image-classif.png" alt="image-classification"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-secondary/100 via-secondary/50 to-transparent z-10">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-accent text-xs font-bold uppercase tracking-wide block mb-2">Deep Learning /
+                            Computer Vision</span>
+                        <h3 class="text-xl font-bold mb-4">Image Classification with CNN</h3>
+                        <p class="text-sm text-gray-400 mb-6">Multi-class classification for 6 natural scene categories
+                            (Buildings, Forest, Glacier, Mountain, Sea, Street) using Intel Image dataset.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex gap-2">
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">TensorFlow</span>
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">CNN</span>
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">TF.js</span>
+                            </div>
+                            <span class="text-accent font-bold">89% Acc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Sentiment Analysis -->
+                <div class="project-card bg-secondary border border-white/10 rounded-3xl overflow-hidden transition-all duration-300 hover:border-accent hover:-translate-y-3 cursor-pointer group"
+                    data-reveal data-project="2">
+                    <div
+                        class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center relative overflow-hidden">
+                        <img src="image/sentiment.png" alt="sentiment-analysis"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-secondary/100 via-secondary/50 to-transparent z-10">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-accent text-xs font-bold uppercase tracking-wide block mb-2">NLP / Web
+                            Scraping</span>
+                        <h3 class="text-xl font-bold mb-4">Sentiment Analysis: ChatGPT</h3>
+                        <p class="text-sm text-gray-400 mb-6">Scraping 10,000+ Indonesian reviews from PlayStore using
+                            custom scraper and performing sentiment analysis with Sastrawi.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex gap-2">
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">Python</span>
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">NLTK</span>
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">Sastrawi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: ML Pipeline -->
+                <div class="project-card bg-secondary border border-white/10 rounded-3xl overflow-hidden transition-all duration-300 hover:border-accent hover:-translate-y-3 cursor-pointer group"
+                    data-reveal data-project="3">
+                    <div
+                        class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center relative overflow-hidden">
+                        <div class="text-5xl z-10">
+                            <img src="image/clustering.png" alt="Customer Segmentation">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-secondary/100 via-secondary/50 to-transparent z-10">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-accent text-xs font-bold uppercase tracking-wide block mb-2">Machine
+                            Learning</span>
+                        <h3 class="text-xl font-bold mb-4">Customer Segmentation</h3>
+                        <p class="text-sm text-gray-400 mb-6">Comparative analysis of 4 algorithms (KNN, RF, NN,
+                            Decision Tree) and customer segmentation using K-Means clustering.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex gap-2">
+                                <span
+                                    class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">Scikit-Learn</span>
+                                <span class="text-xs bg-white/5 px-3 py-1 rounded-full text-gray-400">K-Means</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="mb-16 text-center" data-reveal>
+                <h2 class="text-4xl font-extrabold mb-3">Technical Stack</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fab fa-python text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">Python</h4>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fas fa-brain text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">TensorFlow</h4>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fas fa-chart-line text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">Scikit-Learn</h4>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fas fa-database text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">SQL</h4>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fab fa-js text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">TensorFlow.js</h4>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl text-center transition-all hover:bg-white/10 hover:border-accent hover:scale-105"
+                    data-reveal>
+                    <i class="fab fa-git-alt text-4xl text-accent mb-4"></i>
+                    <h4 class="text-base font-semibold">Git / GitHub</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-16 border-t border-white/10 text-center">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="mb-8" data-reveal>
+                <h2 class="text-3xl font-extrabold mb-2">Let's Collaborate</h2>
+                <p class="text-gray-400">Have a project in mind or just want to say hi?</p>
+            </div>
+            <div class="flex justify-center gap-5 mb-8" data-reveal>
+                <a href="mailto:pajar280505@gmail.com"
+                    class="text-gray-100 text-2xl opacity-60 hover:opacity-100 hover:text-accent transition-all"><i
+                        class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/pajarbeuy"
+                    class="text-gray-100 text-2xl opacity-60 hover:opacity-100 hover:text-accent transition-all"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/pajar-37421b296/"
+                    class=" text-gray-100 text-2xl opacity-60 hover:opacity-100 hover:text-accent transition-all"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://wa.me/6285138003594"
+                    class="text-gray-100 text-2xl opacity-60 hover:opacity-100 hover:text-accent transition-all"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-gray-400 text-sm">&copy; 2026 Pajar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="hidden fixed inset-0 z-[2000] overflow-y-auto p-5">
+        <div class="modal-overlay fixed inset-0 bg-black/85 backdrop-blur-sm"></div>
+        <div
+            class="modal-content relative bg-secondary border border-white/10 rounded-3xl max-w-3xl w-full mx-auto max-h-[90vh] overflow-y-auto z-[2001]">
+            <button
+                class="modal-close absolute top-5 right-5 bg-white/5 border border-white/10 text-gray-100 w-10 h-10 rounded-full text-2xl hover:bg-white/10 hover:rotate-90 transition-all z-10">&times;</button>
+            <div class="modal-body p-10">
+                <!-- Content will be dynamically inserted by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
